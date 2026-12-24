@@ -45,9 +45,42 @@ a,b,c,d=10,4.58,'CODEGNAN',True
 print(a,b,c,d)
 #a,b,c,d=0,4.5,'codegnan',true#raises name error
 #print(d)
-'''
 a,b,c = "codegnan",9,45
 print(a)
+'''
 
 #identifiers-->Names given to the varibles,functions,classes,modules....
 #they aslo follow the rules of varaibles...
+
+#literals,puntuators,operators
+name="codegnan"
+age=9
+price=45.67
+validation=True
+print(price)
+print(type(price))
+print(type(validation))
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
